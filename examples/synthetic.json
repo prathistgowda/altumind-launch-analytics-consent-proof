@@ -1,0 +1,46 @@
+{
+  "note": "Labelled synthetic fixture only. No client data.",
+  "dataLayer": {
+    "pageName": "home",
+    "siteSection": "healthcare",
+    "language": "en"
+  },
+  "requiredElements": [
+    "pageName",
+    "siteSection",
+    "language"
+  ],
+  "rules": [
+    {
+      "name": "page-view-analytics",
+      "extension": "adobe-analytics",
+      "requiresConsent": true,
+      "firesBeforeConsent": false,
+      "enabled": true
+    }
+  ],
+  "consent": {
+    "state": "granted"
+  },
+  "funnel": [
+    {
+      "step": "visit",
+      "count": 1000
+    },
+    {
+      "step": "submit",
+      "count": 300
+    }
+  ],
+  "campaign": {
+    "name": "monthly-education-email",
+    "seedListTested": true,
+    "suppressionApplied": true,
+    "personalizationFields": [
+      "firstName"
+    ],
+    "fallbackFields": [
+      "firstName"
+    ]
+  }
+}
