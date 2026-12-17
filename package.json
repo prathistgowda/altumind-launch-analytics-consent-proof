@@ -1,0 +1,19 @@
+{
+  "name": "altumind-launch-analytics-consent-proof",
+  "version": "1.0.0",
+  "description": "Synthetic expert proof: Launch data layer, Analytics tagging under GDPR consent, Workspace funnels and Campaign Classic proofing (Jan 2020-Jan 2021 patterns).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Prathist Gowda Ashwath Narayana",
+  "keywords": [
+    "adobe-launch",
+    "adobe-analytics",
+    "adobe-campaign-classic",
+    "consent",
+    "gdpr"
+  ],
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
